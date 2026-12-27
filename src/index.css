@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  html, body {
+    overscroll-behavior-y: contain;
+  }
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+}

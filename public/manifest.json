@@ -1,0 +1,16 @@
+{
+  "name": "AGRI-TRACE+ Field & Dashboard",
+  "short_name": "AGRI-TRACE+",
+  "description": "Ekosistem Keterlacakan Geospasial Adaptif untuk 5 Komoditas Strategis Indonesia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
